@@ -1,0 +1,1065 @@
+{
+  "_como_adicionar": "Para adicionar novas fotos, copie a imagem para img/galeria/ e inclua um objeto nesta lista com idx, src, caption, themeId, themeCode, themeTitle, chNum e category (docente | cap14 | cap67 | turma).",
+  "gallery": [
+    {
+      "idx": 0,
+      "caption": "Geometria e Luz — Fotografia estudantil #1 (Composição fotográfica, Drive 2026-2)",
+      "themeId": "p-1",
+      "themeCode": "P.1",
+      "themeTitle": "Geometria e Luz: A Matemática por trás da Composição Fotográfica",
+      "chNum": 0,
+      "category": "docente",
+      "src": "img/galeria/foto_001.jpg"
+    },
+    {
+      "idx": 1,
+      "caption": "Geometria e Luz — Fotografia estudantil #2 (Composição fotográfica, Drive 2026-2)",
+      "themeId": "p-1",
+      "themeCode": "P.1",
+      "themeTitle": "Geometria e Luz: A Matemática por trás da Composição Fotográfica",
+      "chNum": 0,
+      "category": "docente",
+      "src": "img/galeria/foto_002.jpg"
+    },
+    {
+      "idx": 2,
+      "caption": "Geometria e Luz — Fotografia estudantil #3 (Composição fotográfica, Drive 2026-2)",
+      "themeId": "p-1",
+      "themeCode": "P.1",
+      "themeTitle": "Geometria e Luz: A Matemática por trás da Composição Fotográfica",
+      "chNum": 0,
+      "category": "docente",
+      "src": "img/galeria/foto_003.jpg"
+    },
+    {
+      "idx": 3,
+      "caption": "Geometria e Luz — Fotografia estudantil #4 (Composição fotográfica, Drive 2026-2)",
+      "themeId": "p-1",
+      "themeCode": "P.1",
+      "themeTitle": "Geometria e Luz: A Matemática por trás da Composição Fotográfica",
+      "chNum": 0,
+      "category": "docente",
+      "src": "img/galeria/foto_004.jpg"
+    },
+    {
+      "idx": 4,
+      "caption": "Geometria e Luz — Fotografia estudantil #5 (Composição fotográfica, Drive 2026-2)",
+      "themeId": "p-1",
+      "themeCode": "P.1",
+      "themeTitle": "Geometria e Luz: A Matemática por trás da Composição Fotográfica",
+      "chNum": 0,
+      "category": "docente",
+      "src": "img/galeria/foto_005.jpg"
+    },
+    {
+      "idx": 5,
+      "caption": "Geometria e Luz — Fotografia estudantil #6 (Composição fotográfica, Drive 2026-2)",
+      "themeId": "p-1",
+      "themeCode": "P.1",
+      "themeTitle": "Geometria e Luz: A Matemática por trás da Composição Fotográfica",
+      "chNum": 0,
+      "category": "docente",
+      "src": "img/galeria/foto_006.jpg"
+    },
+    {
+      "idx": 6,
+      "caption": "Geometria e Luz — Fotografia estudantil #7 (Composição fotográfica, Drive 2026-2)",
+      "themeId": "p-1",
+      "themeCode": "P.1",
+      "themeTitle": "Geometria e Luz: A Matemática por trás da Composição Fotográfica",
+      "chNum": 0,
+      "category": "docente",
+      "src": "img/galeria/foto_007.jpg"
+    },
+    {
+      "idx": 7,
+      "caption": "Geometria e Luz — Fotografia estudantil #8 (Composição fotográfica, Drive 2026-2)",
+      "themeId": "p-1",
+      "themeCode": "P.1",
+      "themeTitle": "Geometria e Luz: A Matemática por trás da Composição Fotográfica",
+      "chNum": 0,
+      "category": "docente",
+      "src": "img/galeria/foto_008.jpg"
+    },
+    {
+      "idx": 8,
+      "caption": "Geometria e Luz — Fotografia estudantil #9 (Composição fotográfica, Drive 2026-2)",
+      "themeId": "p-1",
+      "themeCode": "P.1",
+      "themeTitle": "Geometria e Luz: A Matemática por trás da Composição Fotográfica",
+      "chNum": 0,
+      "category": "docente",
+      "src": "img/galeria/foto_009.jpg"
+    },
+    {
+      "idx": 9,
+      "caption": "Geometria e Luz — Fotografia estudantil #10 (Composição fotográfica, Drive 2026-2)",
+      "themeId": "p-1",
+      "themeCode": "P.1",
+      "themeTitle": "Geometria e Luz: A Matemática por trás da Composição Fotográfica",
+      "chNum": 0,
+      "category": "docente",
+      "src": "img/galeria/foto_010.jpg"
+    },
+    {
+      "idx": 10,
+      "caption": "Geometria e Luz — Fotografia estudantil #11 (Composição fotográfica, Drive 2026-2)",
+      "themeId": "p-1",
+      "themeCode": "P.1",
+      "themeTitle": "Geometria e Luz: A Matemática por trás da Composição Fotográfica",
+      "chNum": 0,
+      "category": "docente",
+      "src": "img/galeria/foto_011.jpg"
+    },
+    {
+      "idx": 11,
+      "caption": "Geometria e Luz — Fotografia estudantil #12 (Composição fotográfica, Drive 2026-2)",
+      "themeId": "p-1",
+      "themeCode": "P.1",
+      "themeTitle": "Geometria e Luz: A Matemática por trás da Composição Fotográfica",
+      "chNum": 0,
+      "category": "docente",
+      "src": "img/galeria/foto_012.jpg"
+    },
+    {
+      "idx": 12,
+      "caption": "Pop-Up da Turma — Cenário tridimensional com personagens e planos paralelos",
+      "themeId": "p-2",
+      "themeCode": "P.2",
+      "themeTitle": "Criação e Construção de Pop-Up no Ensino de Geometria Espacial",
+      "chNum": 0,
+      "category": "docente",
+      "src": "img/galeria/foto_013.jpg"
+    },
+    {
+      "idx": 13,
+      "caption": "Pop-Up da Turma — Casa em dobra estrutural e paisagem geométrica",
+      "themeId": "p-2",
+      "themeCode": "P.2",
+      "themeTitle": "Criação e Construção de Pop-Up no Ensino de Geometria Espacial",
+      "chNum": 0,
+      "category": "docente",
+      "src": "img/galeria/foto_014.jpg"
+    },
+    {
+      "idx": 14,
+      "caption": "Pop-Up da Turma — Torre de prismas escalonados (árvores e presentes)",
+      "themeId": "p-2",
+      "themeCode": "P.2",
+      "themeTitle": "Criação e Construção de Pop-Up no Ensino de Geometria Espacial",
+      "chNum": 0,
+      "category": "docente",
+      "src": "img/galeria/foto_015.jpg"
+    },
+    {
+      "idx": 15,
+      "caption": "Pop-Up da Turma — Escada de cubos em projeção ortogonal (90°)",
+      "themeId": "p-2",
+      "themeCode": "P.2",
+      "themeTitle": "Criação e Construção de Pop-Up no Ensino de Geometria Espacial",
+      "chNum": 0,
+      "category": "docente",
+      "src": "img/galeria/foto_016.jpg"
+    },
+    {
+      "idx": 16,
+      "caption": "Pop-Up da Turma — Mecanismo de íris/obturador rotacional em papel",
+      "themeId": "p-2",
+      "themeCode": "P.2",
+      "themeTitle": "Criação e Construção de Pop-Up no Ensino de Geometria Espacial",
+      "chNum": 0,
+      "category": "docente",
+      "src": "img/galeria/foto_017.jpg"
+    },
+    {
+      "idx": 17,
+      "caption": "Pop-Up — Modelo didático de referência 1 (dobras e cortes)",
+      "themeId": "p-2",
+      "themeCode": "P.2",
+      "themeTitle": "Criação e Construção de Pop-Up no Ensino de Geometria Espacial",
+      "chNum": 0,
+      "category": "docente",
+      "src": "img/galeria/foto_018.jpg"
+    },
+    {
+      "idx": 18,
+      "caption": "Pop-Up — Modelo didático de referência 2 (estrutura em V)",
+      "themeId": "p-2",
+      "themeCode": "P.2",
+      "themeTitle": "Criação e Construção de Pop-Up no Ensino de Geometria Espacial",
+      "chNum": 0,
+      "category": "docente",
+      "src": "img/galeria/foto_019.jpg"
+    },
+    {
+      "idx": 19,
+      "caption": "Pop-Up — Modelo didático de referência 3 (prismas paralelos)",
+      "themeId": "p-2",
+      "themeCode": "P.2",
+      "themeTitle": "Criação e Construção de Pop-Up no Ensino de Geometria Espacial",
+      "chNum": 0,
+      "category": "docente",
+      "src": "img/galeria/foto_020.jpg"
+    },
+    {
+      "idx": 20,
+      "caption": "Pop-Up — Modelo didático de referência 4 (profundidade)",
+      "themeId": "p-2",
+      "themeCode": "P.2",
+      "themeTitle": "Criação e Construção de Pop-Up no Ensino de Geometria Espacial",
+      "chNum": 0,
+      "category": "docente",
+      "src": "img/galeria/foto_021.jpg"
+    },
+    {
+      "idx": 21,
+      "caption": "Pop-Up — Modelo didático de referência 5 (camadas)",
+      "themeId": "p-2",
+      "themeCode": "P.2",
+      "themeTitle": "Criação e Construção de Pop-Up no Ensino de Geometria Espacial",
+      "chNum": 0,
+      "category": "docente",
+      "src": "img/galeria/foto_022.jpg"
+    },
+    {
+      "idx": 22,
+      "caption": "Pop-Up — Modelo didático de referência 6 (planificação)",
+      "themeId": "p-2",
+      "themeCode": "P.2",
+      "themeTitle": "Criação e Construção de Pop-Up no Ensino de Geometria Espacial",
+      "chNum": 0,
+      "category": "docente",
+      "src": "img/galeria/foto_023.jpg"
+    },
+    {
+      "idx": 23,
+      "caption": "Pop-Up — Modelo didático de referência 7 (montagem final)",
+      "themeId": "p-2",
+      "themeCode": "P.2",
+      "themeTitle": "Criação e Construção de Pop-Up no Ensino de Geometria Espacial",
+      "chNum": 0,
+      "category": "docente",
+      "src": "img/galeria/foto_024.jpg"
+    },
+    {
+      "idx": 24,
+      "caption": "Poema manuscrito e ilustrado com Espiral de Fibonacci — Ana Carolina S. Santana (Turma 2026-2)",
+      "themeId": "p-5",
+      "themeCode": "P.5",
+      "themeTitle": "Poemas Matemáticos Antirracistas: Arte, Educação e Matemática em Verso",
+      "chNum": 0,
+      "category": "docente",
+      "src": "img/galeria/foto_025.jpg"
+    },
+    {
+      "idx": 25,
+      "caption": "Poema ilustrado 'Entre Linhas' — Arte, Educação e Matemática (Turma 2026-2)",
+      "themeId": "p-5",
+      "themeCode": "P.5",
+      "themeTitle": "Poemas Matemáticos Antirracistas: Arte, Educação e Matemática em Verso",
+      "chNum": 0,
+      "category": "docente",
+      "src": "img/galeria/foto_026.jpg"
+    },
+    {
+      "idx": 26,
+      "caption": "Teorema de Pitágoras — Registro fotográfico da construção geométrica",
+      "themeId": "1-1",
+      "themeCode": "1.1",
+      "themeTitle": "Teorema de Pitágoras",
+      "chNum": 1,
+      "category": "cap14",
+      "src": "img/galeria/foto_027.jpg"
+    },
+    {
+      "idx": 27,
+      "caption": "Ordem ao Caos — Molde e composição geométrica 1",
+      "themeId": "1-2",
+      "themeCode": "1.2",
+      "themeTitle": "Ordem ao Caos",
+      "chNum": 1,
+      "category": "cap14",
+      "src": "img/galeria/foto_028.jpg"
+    },
+    {
+      "idx": 28,
+      "caption": "Ordem ao Caos — Registro fotográfico do material didático 2",
+      "themeId": "1-2",
+      "themeCode": "1.2",
+      "themeTitle": "Ordem ao Caos",
+      "chNum": 1,
+      "category": "cap14",
+      "src": "img/galeria/foto_029.jpg"
+    },
+    {
+      "idx": 29,
+      "caption": "Ordem ao Caos — Registro fotográfico do material didático 3",
+      "themeId": "1-2",
+      "themeCode": "1.2",
+      "themeTitle": "Ordem ao Caos",
+      "chNum": 1,
+      "category": "cap14",
+      "src": "img/galeria/foto_030.jpg"
+    },
+    {
+      "idx": 30,
+      "caption": "Ordem ao Caos — Registro fotográfico do material didático 4",
+      "themeId": "1-2",
+      "themeCode": "1.2",
+      "themeTitle": "Ordem ao Caos",
+      "chNum": 1,
+      "category": "cap14",
+      "src": "img/galeria/foto_031.jpg"
+    },
+    {
+      "idx": 31,
+      "caption": "Geometria e Arte — Passo a passo 1 (sólidos e mosaicos)",
+      "themeId": "2-1",
+      "themeCode": "2.1",
+      "themeTitle": "Geometria e Arte: formas, composições e construções do plano ao espaço",
+      "chNum": 2,
+      "category": "cap14",
+      "src": "img/galeria/foto_032.jpg"
+    },
+    {
+      "idx": 32,
+      "caption": "Geometria e Arte — Passo a passo 2 (construção do plano ao espaço)",
+      "themeId": "2-1",
+      "themeCode": "2.1",
+      "themeTitle": "Geometria e Arte: formas, composições e construções do plano ao espaço",
+      "chNum": 2,
+      "category": "cap14",
+      "src": "img/galeria/foto_033.jpg"
+    },
+    {
+      "idx": 33,
+      "caption": "Geometria e Arte — Passo a passo 3 (composições geométricas)",
+      "themeId": "2-1",
+      "themeCode": "2.1",
+      "themeTitle": "Geometria e Arte: formas, composições e construções do plano ao espaço",
+      "chNum": 2,
+      "category": "cap14",
+      "src": "img/galeria/foto_034.jpg"
+    },
+    {
+      "idx": 34,
+      "caption": "Foto 1: Sólidos geométricos construídos (acervo da turma)",
+      "themeId": "2-1",
+      "themeCode": "2.1",
+      "themeTitle": "Geometria e Arte: formas, composições e construções do plano ao espaço",
+      "chNum": 2,
+      "category": "cap14",
+      "src": "img/galeria/foto_035.jpg"
+    },
+    {
+      "idx": 35,
+      "caption": "Foto 2: Tangram geométrico",
+      "themeId": "2-1",
+      "themeCode": "2.1",
+      "themeTitle": "Geometria e Arte: formas, composições e construções do plano ao espaço",
+      "chNum": 2,
+      "category": "cap14",
+      "src": "img/galeria/foto_036.jpg"
+    },
+    {
+      "idx": 36,
+      "caption": "Foto 3: Mosaico geométrico",
+      "themeId": "2-1",
+      "themeCode": "2.1",
+      "themeTitle": "Geometria e Arte: formas, composições e construções do plano ao espaço",
+      "chNum": 2,
+      "category": "cap14",
+      "src": "img/galeria/foto_037.jpg"
+    },
+    {
+      "idx": 37,
+      "caption": "A Ilusão da Profundidade — Esquema do roteiro de perspectiva geométrica",
+      "themeId": "3-1",
+      "themeCode": "3.1",
+      "themeTitle": "A Ilusão da Profundidade — Explorando a Perspectiva Geométrica",
+      "chNum": 3,
+      "category": "cap14",
+      "src": "img/galeria/foto_038.jpg"
+    },
+    {
+      "idx": 38,
+      "caption": "A Ilusão da Profundidade — Registro fotográfico do material didático",
+      "themeId": "3-1",
+      "themeCode": "3.1",
+      "themeTitle": "A Ilusão da Profundidade — Explorando a Perspectiva Geométrica",
+      "chNum": 3,
+      "category": "cap14",
+      "src": "img/galeria/foto_039.jpg"
+    },
+    {
+      "idx": 39,
+      "caption": "Cézanne — Geometrizando formas (referência da atividade)",
+      "themeId": "4-1",
+      "themeCode": "4.1",
+      "themeTitle": "Cézanne: Geometrizando formas",
+      "chNum": 4,
+      "category": "cap14",
+      "src": "img/galeria/foto_040.jpg"
+    },
+    {
+      "idx": 40,
+      "caption": "Cézanne — Registro fotográfico do desenvolvimento 1",
+      "themeId": "4-1",
+      "themeCode": "4.1",
+      "themeTitle": "Cézanne: Geometrizando formas",
+      "chNum": 4,
+      "category": "cap14",
+      "src": "img/galeria/foto_041.jpg"
+    },
+    {
+      "idx": 41,
+      "caption": "Cézanne — Registro fotográfico do desenvolvimento 2",
+      "themeId": "4-1",
+      "themeCode": "4.1",
+      "themeTitle": "Cézanne: Geometrizando formas",
+      "chNum": 4,
+      "category": "cap14",
+      "src": "img/galeria/foto_042.jpg"
+    },
+    {
+      "idx": 42,
+      "caption": "Cézanne — Registro fotográfico do desenvolvimento 3",
+      "themeId": "4-1",
+      "themeCode": "4.1",
+      "themeTitle": "Cézanne: Geometrizando formas",
+      "chNum": 4,
+      "category": "cap14",
+      "src": "img/galeria/foto_043.jpg"
+    },
+    {
+      "idx": 43,
+      "caption": "Cézanne — Registro fotográfico do desenvolvimento 4",
+      "themeId": "4-1",
+      "themeCode": "4.1",
+      "themeTitle": "Cézanne: Geometrizando formas",
+      "chNum": 4,
+      "category": "cap14",
+      "src": "img/galeria/foto_044.jpg"
+    },
+    {
+      "idx": 44,
+      "caption": "Cézanne — Registro fotográfico do desenvolvimento 5",
+      "themeId": "4-1",
+      "themeCode": "4.1",
+      "themeTitle": "Cézanne: Geometrizando formas",
+      "chNum": 4,
+      "category": "cap14",
+      "src": "img/galeria/foto_045.jpg"
+    },
+    {
+      "idx": 45,
+      "caption": "Cézanne — Material para impressão (malha e modelo)",
+      "themeId": "4-1",
+      "themeCode": "4.1",
+      "themeTitle": "Cézanne: Geometrizando formas",
+      "chNum": 4,
+      "category": "cap14",
+      "src": "img/galeria/foto_046.jpg"
+    },
+    {
+      "idx": 46,
+      "caption": "Mondrian — Arte, área e proporção (referência visual)",
+      "themeId": "4-2",
+      "themeCode": "4.2",
+      "themeTitle": "Mondrian: Arte, área e proporção",
+      "chNum": 4,
+      "category": "cap14",
+      "src": "img/galeria/foto_047.jpg"
+    },
+    {
+      "idx": 47,
+      "caption": "Mondrian — Registro fotográfico do desenvolvimento 1",
+      "themeId": "4-2",
+      "themeCode": "4.2",
+      "themeTitle": "Mondrian: Arte, área e proporção",
+      "chNum": 4,
+      "category": "cap14",
+      "src": "img/galeria/foto_048.jpg"
+    },
+    {
+      "idx": 48,
+      "caption": "Mondrian — Registro fotográfico do desenvolvimento 2",
+      "themeId": "4-2",
+      "themeCode": "4.2",
+      "themeTitle": "Mondrian: Arte, área e proporção",
+      "chNum": 4,
+      "category": "cap14",
+      "src": "img/galeria/foto_049.jpg"
+    },
+    {
+      "idx": 49,
+      "caption": "Mondrian — Material para impressão (composição neoplástica)",
+      "themeId": "4-2",
+      "themeCode": "4.2",
+      "themeTitle": "Mondrian: Arte, área e proporção",
+      "chNum": 4,
+      "category": "cap14",
+      "src": "img/galeria/foto_050.jpg"
+    },
+    {
+      "idx": 50,
+      "caption": "Picasso — Arte no plano cartesiano (referência visual)",
+      "themeId": "4-3",
+      "themeCode": "4.3",
+      "themeTitle": "Picasso: Arte no plano cartesiano",
+      "chNum": 4,
+      "category": "cap14",
+      "src": "img/galeria/foto_051.jpg"
+    },
+    {
+      "idx": 51,
+      "caption": "Picasso — Material para impressão (malha de coordenadas 1)",
+      "themeId": "4-3",
+      "themeCode": "4.3",
+      "themeTitle": "Picasso: Arte no plano cartesiano",
+      "chNum": 4,
+      "category": "cap14",
+      "src": "img/galeria/foto_052.jpg"
+    },
+    {
+      "idx": 52,
+      "caption": "Picasso — Material para impressão (malha de coordenadas 2)",
+      "themeId": "4-3",
+      "themeCode": "4.3",
+      "themeTitle": "Picasso: Arte no plano cartesiano",
+      "chNum": 4,
+      "category": "cap14",
+      "src": "img/galeria/foto_053.jpg"
+    },
+    {
+      "idx": 53,
+      "caption": "Mancala Kala — Ilustração do roteiro e tabuleiro",
+      "themeId": "6-1",
+      "themeCode": "6.1",
+      "themeTitle": "Mancala Kala",
+      "chNum": 6,
+      "category": "cap67",
+      "src": "img/galeria/foto_054.jpg"
+    },
+    {
+      "idx": 54,
+      "caption": "Mancala Kala — Registro fotográfico e material de apoio 1",
+      "themeId": "6-1",
+      "themeCode": "6.1",
+      "themeTitle": "Mancala Kala",
+      "chNum": 6,
+      "category": "cap67",
+      "src": "img/galeria/foto_055.jpg"
+    },
+    {
+      "idx": 55,
+      "caption": "Mancala Kala — Registro fotográfico do desenvolvimento 2",
+      "themeId": "6-1",
+      "themeCode": "6.1",
+      "themeTitle": "Mancala Kala",
+      "chNum": 6,
+      "category": "cap67",
+      "src": "img/galeria/foto_056.jpg"
+    },
+    {
+      "idx": 56,
+      "caption": "Mancala Kala — Registro fotográfico do desenvolvimento 3",
+      "themeId": "6-1",
+      "themeCode": "6.1",
+      "themeTitle": "Mancala Kala",
+      "chNum": 6,
+      "category": "cap67",
+      "src": "img/galeria/foto_057.jpg"
+    },
+    {
+      "idx": 57,
+      "caption": "Batalha Naval dos Feijões — Registro fotográfico do tabuleiro de matrizes",
+      "themeId": "6-2",
+      "themeCode": "6.2",
+      "themeTitle": "Batalha Naval dos Feijões",
+      "chNum": 6,
+      "category": "cap67",
+      "src": "img/galeria/foto_058.jpg"
+    },
+    {
+      "idx": 58,
+      "caption": "Batalha Naval dos Feijões — Dinâmica com linhas e colunas",
+      "themeId": "6-2",
+      "themeCode": "6.2",
+      "themeTitle": "Batalha Naval dos Feijões",
+      "chNum": 6,
+      "category": "cap67",
+      "src": "img/galeria/foto_059.jpg"
+    },
+    {
+      "idx": 59,
+      "caption": "Contos Matemáticos — Roteiro ilustrado da atividade",
+      "themeId": "6-3",
+      "themeCode": "6.3",
+      "themeTitle": "Contos Matemáticos",
+      "chNum": 6,
+      "category": "cap67",
+      "src": "img/galeria/foto_060.jpg"
+    },
+    {
+      "idx": 60,
+      "caption": "Contos Matemáticos — Registro fotográfico do desenvolvimento",
+      "themeId": "6-3",
+      "themeCode": "6.3",
+      "themeTitle": "Contos Matemáticos",
+      "chNum": 6,
+      "category": "cap67",
+      "src": "img/galeria/foto_061.jpg"
+    },
+    {
+      "idx": 61,
+      "caption": "Funções do 1º e 2º Grau — Roteiro visual da atividade",
+      "themeId": "7-1",
+      "themeCode": "7.1",
+      "themeTitle": "A Arte a Partir das Funções do 1º e 2º Grau",
+      "chNum": 7,
+      "category": "cap67",
+      "src": "img/galeria/foto_062.jpg"
+    },
+    {
+      "idx": 62,
+      "caption": "Funções — Registro fotográfico do desenvolvimento 1",
+      "themeId": "7-1",
+      "themeCode": "7.1",
+      "themeTitle": "A Arte a Partir das Funções do 1º e 2º Grau",
+      "chNum": 7,
+      "category": "cap67",
+      "src": "img/galeria/foto_063.jpg"
+    },
+    {
+      "idx": 63,
+      "caption": "Funções — Registro fotográfico do desenvolvimento 2",
+      "themeId": "7-1",
+      "themeCode": "7.1",
+      "themeTitle": "A Arte a Partir das Funções do 1º e 2º Grau",
+      "chNum": 7,
+      "category": "cap67",
+      "src": "img/galeria/foto_064.jpg"
+    },
+    {
+      "idx": 64,
+      "caption": "Funções — Registro fotográfico do desenvolvimento 3",
+      "themeId": "7-1",
+      "themeCode": "7.1",
+      "themeTitle": "A Arte a Partir das Funções do 1º e 2º Grau",
+      "chNum": 7,
+      "category": "cap67",
+      "src": "img/galeria/foto_065.jpg"
+    },
+    {
+      "idx": 65,
+      "caption": "Funções — Registro fotográfico do desenvolvimento 4",
+      "themeId": "7-1",
+      "themeCode": "7.1",
+      "themeTitle": "A Arte a Partir das Funções do 1º e 2º Grau",
+      "chNum": 7,
+      "category": "cap67",
+      "src": "img/galeria/foto_066.jpg"
+    },
+    {
+      "idx": 66,
+      "caption": "Funções — Material complementar para impressão",
+      "themeId": "7-1",
+      "themeCode": "7.1",
+      "themeTitle": "A Arte a Partir das Funções do 1º e 2º Grau",
+      "chNum": 7,
+      "category": "cap67",
+      "src": "img/galeria/foto_067.jpg"
+    },
+    {
+      "idx": 67,
+      "caption": "Tecendo a Matemática — Referência de padronagem 1",
+      "themeId": "7-2",
+      "themeCode": "7.2",
+      "themeTitle": "Tecendo a Matemática",
+      "chNum": 7,
+      "category": "cap67",
+      "src": "img/galeria/foto_068.jpg"
+    },
+    {
+      "idx": 68,
+      "caption": "Tecendo a Matemática — Referência de padronagem 2",
+      "themeId": "7-2",
+      "themeCode": "7.2",
+      "themeTitle": "Tecendo a Matemática",
+      "chNum": 7,
+      "category": "cap67",
+      "src": "img/galeria/foto_069.jpg"
+    },
+    {
+      "idx": 69,
+      "caption": "Tecendo a Matemática — Esquema geométrico da trama",
+      "themeId": "7-2",
+      "themeCode": "7.2",
+      "themeTitle": "Tecendo a Matemática",
+      "chNum": 7,
+      "category": "cap67",
+      "src": "img/galeria/foto_070.jpg"
+    },
+    {
+      "idx": 70,
+      "caption": "Tecendo a Matemática — Trama artesanal e simetria",
+      "themeId": "7-2",
+      "themeCode": "7.2",
+      "themeTitle": "Tecendo a Matemática",
+      "chNum": 7,
+      "category": "cap67",
+      "src": "img/galeria/foto_071.jpg"
+    },
+    {
+      "idx": 71,
+      "caption": "Tecendo a Matemática — Registro da tecelagem em sala",
+      "themeId": "7-2",
+      "themeCode": "7.2",
+      "themeTitle": "Tecendo a Matemática",
+      "chNum": 7,
+      "category": "cap67",
+      "src": "img/galeria/foto_072.jpg"
+    },
+    {
+      "idx": 72,
+      "caption": "Tecendo a Matemática — Roteiro visual",
+      "themeId": "7-2",
+      "themeCode": "7.2",
+      "themeTitle": "Tecendo a Matemática",
+      "chNum": 7,
+      "category": "cap67",
+      "src": "img/galeria/foto_073.jpg"
+    },
+    {
+      "idx": 73,
+      "caption": "Tecendo a Matemática — Registro fotográfico do material didático",
+      "themeId": "7-2",
+      "themeCode": "7.2",
+      "themeTitle": "Tecendo a Matemática",
+      "chNum": 7,
+      "category": "cap67",
+      "src": "img/galeria/foto_074.jpg"
+    },
+    {
+      "idx": 74,
+      "caption": "Geometria Sona — Roteiro visual dos desenhos na areia",
+      "themeId": "7-3",
+      "themeCode": "7.3",
+      "themeTitle": "A Geometria Sona: A Matemática dos padrões",
+      "chNum": 7,
+      "category": "cap67",
+      "src": "img/galeria/foto_075.jpg"
+    },
+    {
+      "idx": 75,
+      "caption": "Geometria Sona — Registro fotográfico do desenvolvimento 1",
+      "themeId": "7-3",
+      "themeCode": "7.3",
+      "themeTitle": "A Geometria Sona: A Matemática dos padrões",
+      "chNum": 7,
+      "category": "cap67",
+      "src": "img/galeria/foto_076.jpg"
+    },
+    {
+      "idx": 76,
+      "caption": "Geometria Sona — Registro fotográfico do desenvolvimento 2",
+      "themeId": "7-3",
+      "themeCode": "7.3",
+      "themeTitle": "A Geometria Sona: A Matemática dos padrões",
+      "chNum": 7,
+      "category": "cap67",
+      "src": "img/galeria/foto_077.jpg"
+    },
+    {
+      "idx": 77,
+      "caption": "Geometria Sona — Registro fotográfico do desenvolvimento 3",
+      "themeId": "7-3",
+      "themeCode": "7.3",
+      "themeTitle": "A Geometria Sona: A Matemática dos padrões",
+      "chNum": 7,
+      "category": "cap67",
+      "src": "img/galeria/foto_078.jpg"
+    },
+    {
+      "idx": 78,
+      "caption": "Geometria Sona — Registro fotográfico do desenvolvimento 4",
+      "themeId": "7-3",
+      "themeCode": "7.3",
+      "themeTitle": "A Geometria Sona: A Matemática dos padrões",
+      "chNum": 7,
+      "category": "cap67",
+      "src": "img/galeria/foto_079.jpg"
+    },
+    {
+      "idx": 79,
+      "caption": "Geometria Sona — Material complementar para impressão",
+      "themeId": "7-3",
+      "themeCode": "7.3",
+      "themeTitle": "A Geometria Sona: A Matemática dos padrões",
+      "chNum": 7,
+      "category": "cap67",
+      "src": "img/galeria/foto_080.jpg"
+    },
+    {
+      "idx": 80,
+      "caption": "Aula 3 (29/08/2026) — Socialização das propostas didáticas",
+      "themeId": "",
+      "themeCode": "Turma",
+      "themeTitle": "Aula 3 — Planejamento de Ações (29/08/2026)",
+      "chNum": -1,
+      "category": "turma",
+      "src": "img/galeria/foto_081.jpg"
+    },
+    {
+      "idx": 81,
+      "caption": "Aula 3 (29/08/2026) — Registros da turma de Arte e Educação Matemática",
+      "themeId": "",
+      "themeCode": "Turma",
+      "themeTitle": "Aula 3 — Planejamento de Ações (29/08/2026)",
+      "chNum": -1,
+      "category": "turma",
+      "src": "img/galeria/foto_082.jpg"
+    },
+    {
+      "idx": 82,
+      "caption": "Geometria e Luz — Composição fotográfica no horizonte ao pôr do sol (Drive 2026-2)",
+      "themeId": "p-1",
+      "themeCode": "P.1",
+      "themeTitle": "Geometria e Luz: A Matemática por trás da Composição Fotográfica",
+      "chNum": 0,
+      "category": "docente",
+      "src": "img/galeria/foto_083.jpg"
+    },
+    {
+      "idx": 83,
+      "caption": "Geometria e Luz — Linhas paralelas, horizonte e ponto focal marítimo (Drive 2026-2)",
+      "themeId": "p-1",
+      "themeCode": "P.1",
+      "themeTitle": "Geometria e Luz: A Matemática por trás da Composição Fotográfica",
+      "chNum": 0,
+      "category": "docente",
+      "src": "img/galeria/foto_084.jpg"
+    },
+    {
+      "idx": 84,
+      "caption": "Geometria e Luz — Regra dos terços e geometria natural na orla (Drive 2026-2)",
+      "themeId": "p-1",
+      "themeCode": "P.1",
+      "themeTitle": "Geometria e Luz: A Matemática por trás da Composição Fotográfica",
+      "chNum": 0,
+      "category": "docente",
+      "src": "img/galeria/foto_085.jpg"
+    },
+    {
+      "idx": 85,
+      "caption": "Pop-Up na Geometria Espacial — Protótipo de cubo articulado em cartão (Drive 2026-2)",
+      "themeId": "p-2",
+      "themeCode": "P.2",
+      "themeTitle": "Criação e Construção de Pop-Up no Ensino de Geometria Espacial",
+      "chNum": 0,
+      "category": "docente",
+      "src": "img/galeria/foto_086.jpg"
+    },
+    {
+      "idx": 86,
+      "caption": "Pop-Up na Geometria Espacial — Vista lateral da estrutura prismática (Drive 2026-2)",
+      "themeId": "p-2",
+      "themeCode": "P.2",
+      "themeTitle": "Criação e Construção de Pop-Up no Ensino de Geometria Espacial",
+      "chNum": 0,
+      "category": "docente",
+      "src": "img/galeria/foto_087.jpg"
+    },
+    {
+      "idx": 87,
+      "caption": "Pop-Up na Geometria Espacial — Recorte circular tridimensional em cartão vermelho (Drive 2026-2)",
+      "themeId": "p-2",
+      "themeCode": "P.2",
+      "themeTitle": "Criação e Construção de Pop-Up no Ensino de Geometria Espacial",
+      "chNum": 0,
+      "category": "docente",
+      "src": "img/galeria/foto_088.jpg"
+    },
+    {
+      "idx": 88,
+      "caption": "Pop-Up na Geometria Espacial — Estrutura escalonada em camadas tridimensionais (Drive 2026-2)",
+      "themeId": "p-2",
+      "themeCode": "P.2",
+      "themeTitle": "Criação e Construção de Pop-Up no Ensino de Geometria Espacial",
+      "chNum": 0,
+      "category": "docente",
+      "src": "img/galeria/foto_089.jpg"
+    },
+    {
+      "idx": 89,
+      "caption": "Pop-Up na Geometria Espacial — Composição geométrica espelhada em planos ortogonais (Drive 2026-2)",
+      "themeId": "p-2",
+      "themeCode": "P.2",
+      "themeTitle": "Criação e Construção de Pop-Up no Ensino de Geometria Espacial",
+      "chNum": 0,
+      "category": "docente",
+      "src": "img/galeria/foto_090.jpg"
+    },
+    {
+      "idx": 90,
+      "caption": "Pop-Up e Dobradura Didática — Cartão interativo sobre Equação do 2º Grau (Drive 2026-2)",
+      "themeId": "p-2",
+      "themeCode": "P.2",
+      "themeTitle": "Criação e Construção de Pop-Up no Ensino de Geometria Espacial",
+      "chNum": 0,
+      "category": "docente",
+      "src": "img/galeria/foto_091.jpg"
+    },
+    {
+      "idx": 91,
+      "caption": "Poemas Matemáticos Antirracistas — Palestra online com Prof. Dr. Sidcley Caldas (UFBA) em 21/11/2026",
+      "themeId": "p-5",
+      "themeCode": "P.5",
+      "themeTitle": "Poemas Matemáticos Antirracistas: Arte, Educação e Matemática em Verso",
+      "chNum": 0,
+      "category": "docente",
+      "src": "img/galeria/foto_092.jpg"
+    },
+    {
+      "idx": 92,
+      "caption": "Poemas Matemáticos Antirracistas Comentados — Capa da obra de Sidcley Dalmo Teixeira Caldas",
+      "themeId": "p-5",
+      "themeCode": "P.5",
+      "themeTitle": "Poemas Matemáticos Antirracistas: Arte, Educação e Matemática em Verso",
+      "chNum": 0,
+      "category": "docente",
+      "src": "img/galeria/foto_093.jpg"
+    },
+    {
+      "idx": 93,
+      "caption": "Teorema de Pitágoras — Infográfico passo a passo: Construindo o Teorema de Pitágoras",
+      "themeId": "1-1",
+      "themeCode": "1.1",
+      "themeTitle": "Teorema de Pitágoras",
+      "chNum": 1,
+      "category": "cap14",
+      "src": "img/galeria/foto_094.jpg"
+    },
+    {
+      "idx": 94,
+      "caption": "Ordem ao Caos — Infográfico: Construindo uma cidade com figuras geométricas",
+      "themeId": "1-2",
+      "themeCode": "1.2",
+      "themeTitle": "Ordem ao Caos",
+      "chNum": 1,
+      "category": "cap14",
+      "src": "img/galeria/foto_095.jpg"
+    },
+    {
+      "idx": 95,
+      "caption": "Ordem ao Caos — Molde geométrico de círculos para recorte e composição",
+      "themeId": "1-2",
+      "themeCode": "1.2",
+      "themeTitle": "Ordem ao Caos",
+      "chNum": 1,
+      "category": "cap14",
+      "src": "img/galeria/foto_096.jpg"
+    },
+    {
+      "idx": 96,
+      "caption": "Ordem ao Caos — Molde geométrico de quadrados para recorte e composição",
+      "themeId": "1-2",
+      "themeCode": "1.2",
+      "themeTitle": "Ordem ao Caos",
+      "chNum": 1,
+      "category": "cap14",
+      "src": "img/galeria/foto_097.jpg"
+    },
+    {
+      "idx": 97,
+      "caption": "Corrida das Pólis — Infográfico do tabuleiro e regras da jornada matemática",
+      "themeId": "1-3",
+      "themeCode": "1.3",
+      "themeTitle": "Corrida das Pólis",
+      "chNum": 1,
+      "category": "cap14",
+      "src": "img/galeria/foto_098.jpg"
+    },
+    {
+      "idx": 98,
+      "caption": "Geometria e Arte — Protótipo de prisma retangular construído a partir de planificação",
+      "themeId": "2-1",
+      "themeCode": "2.1",
+      "themeTitle": "Geometria e Arte: formas, composições e construções do plano ao espaço",
+      "chNum": 2,
+      "category": "cap14",
+      "src": "img/galeria/foto_099.jpg"
+    },
+    {
+      "idx": 99,
+      "caption": "Cézanne: Geometrizando formas — Composição em malha quadriculada 10×10 (pôr do sol)",
+      "themeId": "4-1",
+      "themeCode": "4.1",
+      "themeTitle": "Cézanne: Geometrizando formas",
+      "chNum": 4,
+      "category": "cap14",
+      "src": "img/galeria/foto_100.jpg"
+    },
+    {
+      "idx": 100,
+      "caption": "Cézanne: Geometrizando formas — Composição em malha quadriculada 10×10 (simetria em pixel art)",
+      "themeId": "4-1",
+      "themeCode": "4.1",
+      "themeTitle": "Cézanne: Geometrizando formas",
+      "chNum": 4,
+      "category": "cap14",
+      "src": "img/galeria/foto_101.jpg"
+    },
+    {
+      "idx": 101,
+      "caption": "Mondrian: Arte, área e proporção — Composição geométrica com retângulos e cores primárias",
+      "themeId": "4-2",
+      "themeCode": "4.2",
+      "themeTitle": "Mondrian: Arte, área e proporção",
+      "chNum": 4,
+      "category": "cap14",
+      "src": "img/galeria/foto_102.jpg"
+    },
+    {
+      "idx": 102,
+      "caption": "Contos Matemáticos — Infográfico passo a passo: Como escrever um conto matemático",
+      "themeId": "6-3",
+      "themeCode": "6.3",
+      "themeTitle": "Contos Matemáticos",
+      "chNum": 6,
+      "category": "cap67",
+      "src": "img/galeria/foto_103.jpg"
+    },
+    {
+      "idx": 103,
+      "caption": "Aula 3 (29/08/2026) — Protótipo de experimento didático no planejamento de ações (UESC)",
+      "themeId": "",
+      "themeCode": "Turma",
+      "themeTitle": "Aula 3 — Planejamento de Ações (29/08/2026)",
+      "chNum": -1,
+      "category": "turma",
+      "src": "img/galeria/foto_104.jpg"
+    },
+    {
+      "idx": 104,
+      "caption": "Rotação por Estações (06/09/2026) — Infográfico do passo a passo da ação na escola",
+      "themeId": "",
+      "themeCode": "Turma",
+      "themeTitle": "Metodologia de Rotação por Estações (06/09/2026)",
+      "chNum": -1,
+      "category": "turma",
+      "src": "img/galeria/foto_105.jpg"
+    },
+    {
+      "idx": 105,
+      "caption": "Formação Toda Matemática (17/09/2026) — Convite oficial da ação na SME Itabuna",
+      "themeId": "",
+      "themeCode": "Turma",
+      "themeTitle": "Ação de Extensão — SME Itabuna (17/09/2026)",
+      "chNum": -1,
+      "category": "turma",
+      "src": "img/galeria/foto_106.jpg"
+    }
+  ]
+}
